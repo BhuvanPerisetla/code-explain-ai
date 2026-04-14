@@ -1,0 +1,13 @@
+# Security
+.env
+*.env
+.env.local
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
